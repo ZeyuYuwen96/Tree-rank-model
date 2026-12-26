@@ -14,9 +14,7 @@ A high-dimensional VAR models temporal dependence among many time series. Its au
 - [`tree rank hmc.ipynb`](tree%20rank%20hmc.ipynb) explores a tree-sparse Bayesian VAR in PyTorch. It constructs a posterior log density, uses MAP optimization for initialization, experiments with Hamiltonian Monte Carlo and NUTS through `hamiltorch`, and inspects posterior edge probabilities and model fit.
 - [`time_series.pkl`](time_series.pkl) is loaded by the HMC notebook as input time-series data. Its original source, preprocessing, and permission to redistribute are not documented here; those details need confirmation before the file is reused or redistributed elsewhere.
 
-## Relationship to the published implementation
 
-[Leo Duan's Spanning-Tree-VAR repository](https://github.com/leoduan/Spanning-Tree-VAR) contains the R/C++ research implementation and simulation scripts associated with the paper. The notebooks here are separate Python explorations. They are not a complete reproduction of the published experiments or the primary implementation of the method.
 
 ## Software and status
 
