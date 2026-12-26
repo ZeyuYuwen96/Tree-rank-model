@@ -20,8 +20,3 @@ A high-dimensional VAR models temporal dependence among many time series. Its au
 
 The notebooks use Python with NumPy, PyTorch, Matplotlib, NetworkX, Pandas, and `hamiltorch`. They are research-stage materials: dependencies are not pinned, and compatibility with current software versions has not been independently verified. This repository is maintained as an archive of these explorations.
 
-## Citation
-
-If you use the methodology from the published research, please cite:
-
-Duan, Leo L., Zeyu Yuwen, George Michailidis, and Zhengwu Zhang (2023). “Low Tree-Rank Bayesian Vector Autoregression Models.” *Journal of Machine Learning Research* 24(286): 1–35. https://jmlr.org/papers/v24/22-0360.html
