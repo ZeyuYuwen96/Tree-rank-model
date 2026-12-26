@@ -12,7 +12,7 @@ A high-dimensional VAR models temporal dependence among many time series. Its au
 
 - [`illustration.ipynb`](illustration.ipynb) explores weighted graphs and spanning-tree calculations. It uses PyTorch matrix operations and derivatives to calculate tree-related quantities, then visualizes graphs with NetworkX.
 - [`tree rank hmc.ipynb`](tree%20rank%20hmc.ipynb) explores a tree-sparse Bayesian VAR in PyTorch. It constructs a posterior log density, uses MAP optimization for initialization, experiments with Hamiltonian Monte Carlo and NUTS through `hamiltorch`, and inspects posterior edge probabilities and model fit.
-- [`time_series.pkl`](time_series.pkl) is loaded by the HMC notebook as input time-series data. Its original source, preprocessing, and permission to redistribute are not documented here; those details need confirmation before the file is reused or redistributed elsewhere.
+- [`time_series.pkl`](time_series.pkl) is loaded by the HMC notebook as input time-series data. 
 
 
 
